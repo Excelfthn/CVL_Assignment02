@@ -1,5 +1,6 @@
 # Object Detection Methods Assignment
-This repository contains my assignment for Computer Vision (CV) on Object Detection Method.
+This repository contains my assignment for **Computer Vision (CV)** on **Object Detection Method**.
+
 The project demonstrates an object detection using segmentation (thresholding) approach without using library. In this project, face detection is performed, along with an analysis of the results in terms of Accuracy and IoU (Intersection over Union).
 
 ## Methodology
