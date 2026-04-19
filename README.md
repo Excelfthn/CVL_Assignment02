@@ -5,26 +5,22 @@ The project demonstrates an object detection using segmentation (thresholding) a
 ## Methodology
 1. Synthetic Data Creation
 We generate controlled test images:
-Image 1: Single white circle → ideal detection case
-Image 2: Two rectangles → multiple object detection
-Image 3: Mixed intensity objects → robustness test
-
+- Image 1: Single white circle → ideal detection case
+- Image 2: Two rectangles → multiple object detection
+- Image 3: Mixed intensity objects → robustness test
 2. Thresholding (Segmentation)
 We convert grayscale images into binary images using a threshold value:
 High threshold → fewer detections
 Low threshold → more detections (but noisy)
-
 3. Connected Component Analysis
 After segmentation:
 Identify separate object regions
 Label each connected component
 Extract bounding boxes for each object
-
 4. Evaluation Metrics
 We measure performance using:
-Accuracy → correctness of detection
-IoU (Intersection over Union) → overlap between prediction and ground truth
-
+- Accuracy → correctness of detection
+- IoU (Intersection over Union) → overlap between prediction and ground truth
 5. Real Image Testing
 The model is tested on real-world face images to analyze:
 Impact of lighting variation
